@@ -1,12 +1,13 @@
 body {
-  font-family: system-ui, sans-serif;
+  /* font-family: system-ui, sans-serif; */
   max-width: 1500px;
   margin: 2rem auto;
   padding: 0 1rem;
   line-height: 1.6;
   text-align: center;
   background-color: black;
-  /* font-family: Georgia, serif; */
+  font-family: Georgia, serif;
+  font-size: 18;
 }
 
 nav a {
